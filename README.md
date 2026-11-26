@@ -5,5 +5,5 @@
 ### 👋 Xin chào, mình là Nhật Huy 
 - 🎓 Sinh viên ngành **Công nghệ Kỹ thuật Thiết kế Vi mạch** – HCMUTE
 - 💻 Đang học tập thiết kế mạch số với **Verilog HDL** và mô phỏng dạng sóng trên **Ubuntu Linux**
-- 🎯 Mục tiêu: Trở thành **RTL Design **
+- 🎯 Mục tiêu: Trở thành RTL Design 
 
