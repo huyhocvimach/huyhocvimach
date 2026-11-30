@@ -1,31 +1,53 @@
 <div align="center">
 
+<!-- BANNER NỀN ĐỘNG CHỦ ĐỀ VI MẠCH (LIÊN KẾT TỚI PORTFOLIO .IO) -->
 <a href="https://huyhocvimach.github.io">
   <img src="./banner_portfolio.gif" alt="Vo Nhat Huy — IC Design & Digital Logic" width="100%" />
 </a>
 
 <br/><br/>
 
-<table>
-  <tr>
-    <td align="center"><a href="#01--hardware--bare-metal-c"><strong>01 · Bare-metal C</strong></a><br/><sub>DDRB · PORTB · Bitmask</sub></td>
-    <td align="center"><a href="#02--digital-logic--verilog"><strong>02 · Logic &amp; Verilog</strong></a><br/><sub>Boole · RTL · Waveform</sub></td>
-    <td align="center"><a href="#03--linux--eda-workflow"><strong>03 · Linux &amp; Workflow</strong></a><br/><sub>WSL2 · Makefile · Git</sub></td>
-    <td align="center"><a href="#04--academic--career-roadmap"><strong>04 · Lộ trình IC</strong></a><br/><sub>HCMUTE · IC Design</sub></td>
-  </tr>
-</table>
-
-<a href="https://huyhocvimach.github.io">
-  <img src="https://img.shields.io/badge/Trang%20Web%20Ch%C3%ADnh-huyhocvimach.github.io-111827?style=for-the-badge" alt="Trang Web Chính" />
+<!-- HỆ THỐNG 4 NÚT ĐIỀU HƯỚNG CÓ Ý NGHĨA — TƯƠNG ỨNG 4 TRỤ CỘT NĂNG LỰC -->
+<a href="#01--hardware--bare-metal-c">
+  <img src="https://img.shields.io/badge/01-Bare--metal_C-0A101D?style=for-the-badge&labelColor=0284C7" alt="01 Bare-metal C" />
 </a>
+<a href="#02--digital-logic--verilog">
+  <img src="https://img.shields.io/badge/02-Logic_%26_Verilog-0A101D?style=for-the-badge&labelColor=0284C7" alt="02 Logic & Verilog" />
+</a>
+<a href="#03--linux--eda-workflow">
+  <img src="https://img.shields.io/badge/03-Linux_%26_Workflow-0A101D?style=for-the-badge&labelColor=0284C7" alt="03 Linux & Workflow" />
+</a>
+<a href="#04--academic--career-roadmap">
+  <img src="https://img.shields.io/badge/04-L%E1%BB%99_tr%C3%ACnh_IC-0A101D?style=for-the-badge&labelColor=0284C7" alt="04 Lộ trình IC" />
+</a>
+
+<br/><br/>
+
+<!-- LIÊN KẾT TRANG WEB CHÍNH & HỒ SƠ -->
+<a href="https://huyhocvimach.github.io">
+  <img src="https://img.shields.io/badge/PORTFOLIO_WEB-huyhocvimach.github.io-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio Web" />
+</a>
+<a href="https://github.com/huyhocvimach?tab=repositories">
+  <img src="https://img.shields.io/badge/REPOSITORIES-M%C3%A3_Ngu%E1%BB%93n_%26_Lab-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Repositories" />
+</a>
+
+<br/><br/>
+
+> **Võ Nhật Huy (`huyhocvimach`)** · Sinh viên ngành **Công nghệ Kỹ thuật Thiết kế Vi mạch** tại **HCMUTE**  
+> Tư duy đi từ bản chất vật lý & phần cứng cấp thanh ghi đến mô tả mạch số **RTL / Verilog** trên nền tảng **Linux (WSL2)**[cite: 12, 13, 14].
 
 </div>
 
 ---
 
-### 01 · Hardware & Bare-metal C
-Làm chủ phần cứng cấp thanh ghi (`DDRB`, `PORTB`), thao tác bitmask (`<<`, `|`, `^`) và quy trình biên dịch/nạp qua dòng lệnh thay vì phụ thuộc hoàn toàn vào thư viện có sẵn.
+## 01 · Hardware & Bare-metal C
+Thay vì gọi các hàm thư viện che giấu phần cứng (`digitalWrite()`), mình tập trung bóc tách "hộp đen" của vi điều khiển **ATmega328P**, làm việc trực tiếp với các thanh ghi ánh xạ bộ nhớ (Memory-Mapped I/O) và cấu trúc Port 8-bit (`Port B`, `Port C`, `Port D`).
+
+* **Cấu hình hướng dữ liệu (`DDRx`):** Sử dụng mặt nạ bit (`1 << DDB5`) kết hợp phép toán logic `OR` (`|=`) để thiết lập chân `PB5` (Digital Pin 13) làm ngõ ra mà giữ nguyên toàn bộ trạng thái các chân còn lại trên Port B.
+* **Điều khiển trạng thái & Đảo bit (`PORTx`):** Ứng dụng phép toán `XOR` (`^=`) để lật trạng thái logic (`0V` $\leftrightarrow$ `5V`) chính xác tại vị trí bit mục tiêu[cite: 14].
+* **Mô hình kiểm thử Mini-ATE:** Dùng vi điều khiển làm bộ phát xung nhịp, bơm tín hiệu kiểm thử vào các mạch bán dẫn rời (Transistor BJT, IC logic 74HC) trên Breadboard để kiểm chứng bảng chân trị thực tế[cite: 13, 14].
 
 ```text
-[ PB7  PB6  PB5  PB4  PB3  PB2  PB1  PB0 ]
-[  x    x   [1]    x    x    x    x    x  ]  -->  DDRB |= (1 << DDB5)  |  PORTB ^= (1 << PORTB5)
+[ PB7  PB6  PB5  PB4  PB3  PB2  PB1  PB0 ]   <-- Port B (8-bit Hardware Register)
+[  x    x   [1]    x    x    x    x    x  ]   --> DDRB  |= (1 << DDB5);    // Set PB5 as OUTPUT
+[  x    x  [0/1]   x    x    x    x    x  ]   --> PORTB ^= (1 << PORTB5);  // Toggle LED state
