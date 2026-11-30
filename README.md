@@ -1,27 +1,43 @@
 <div align="center">
 
-<!-- BANNER NỀN ĐỘNG CHỦ ĐỀ VI MẠCH (LIÊN KẾT TỚI PORTFOLIO .IO) -->
+<!-- THANH TOPBAR & BANNER NỀN ĐỘNG CHỦ ĐỀ VI MẠCH -->
+<a href="https://huyhocvimach.github.io">
+  <img src="./topbar.svg" alt="Topbar Navigation" width="100%" />
+</a>
+
 <a href="https://huyhocvimach.github.io">
   <img src="./banner_portfolio.gif" alt="Vo Nhat Huy — IC Design & Digital Logic" width="100%" />
 </a>
 
 <br/><br/>
 
-<!-- HỆ THỐNG 4 NÚT ĐIỀU HƯỚNG CÓ Ý NGHĨA — TƯƠNG ỨNG 4 TRỤ CỘT NĂNG LỰC -->
-<a href="#01--hardware--bare-metal-c">
-  <img src="https://img.shields.io/badge/01-Bare--metal_C-0A101D?style=for-the-badge&labelColor=0284C7" alt="01 Bare-metal C" />
-</a>
-<a href="#02--digital-logic--verilog">
-  <img src="https://img.shields.io/badge/02-Logic_%26_Verilog-0A101D?style=for-the-badge&labelColor=0284C7" alt="02 Logic & Verilog" />
-</a>
-<a href="#03--linux--eda-workflow">
-  <img src="https://img.shields.io/badge/03-Linux_%26_Workflow-0A101D?style=for-the-badge&labelColor=0284C7" alt="03 Linux & Workflow" />
-</a>
-<a href="#04--academic--career-roadmap">
-  <img src="https://img.shields.io/badge/04-L%E1%BB%99_tr%C3%ACnh_IC-0A101D?style=for-the-badge&labelColor=0284C7" alt="04 Lộ trình IC" />
-</a>
+<!-- HỆ THỐNG 4 NÚT ĐIỀU HƯỚNG SVG TÙY CHỈNH CỦA BẠN -->
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <a href="#01--hardware--bare-metal-c">
+        <img src="./btn_01.svg" alt="01 Bare-metal C" width="100%" />
+      </a>
+    </td>
+    <td align="center" width="25%">
+      <a href="#02--digital-logic--verilog">
+        <img src="./btn_02.svg" alt="02 Logic & Verilog" width="100%" />
+      </a>
+    </td>
+    <td align="center" width="25%">
+      <a href="#03--linux--eda-workflow">
+        <img src="./btn_03.svg" alt="03 Linux & Workflow" width="100%" />
+      </a>
+    </td>
+    <td align="center" width="25%">
+      <a href="#04--academic--career-roadmap">
+        <img src="./btn_04.svg" alt="04 Lộ trình IC" width="100%" />
+      </a>
+    </td>
+  </tr>
+</table>
 
-<br/><br/>
+<br/>
 
 <!-- LIÊN KẾT TRANG WEB CHÍNH & HỒ SƠ -->
 <a href="https://huyhocvimach.github.io">
