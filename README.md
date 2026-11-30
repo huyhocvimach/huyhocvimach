@@ -1,55 +1,49 @@
 <div align="center">
 
-  <!-- Thanh tiêu đề nền tối -->
-  <img src="./assets/topbar.svg" width="100%" />
-
-  <br/>
-
-  <!-- Banner động 18s (bấm vào mở trang web chính) -->
+  <!-- Khối ảnh nền động trung tâm (liên kết tới trang web .io) -->
   <a href="https://huyhocvimach.github.io">
-    <img src="./banner_portfolio.gif" alt="Võ Nhật Huy - IC Design" width="100%" />
+    <img src="./banner_portfolio.gif" alt="huyhocvimach — IC Design Dynamic Banner" width="100%" />
   </a>
 
   <br/><br/>
 
-  <!-- Hàng 4 nút bấm điều hướng nằm ngang giống hệt mẫu -->
-  <p>
-    <a href="#01--giới-thiệu"><img src="./assets/btn_01.svg" width="23.5%" /></a>
-    <a href="#02--đang-học"><img src="./assets/btn_02.svg" width="23.5%" /></a>
-    <a href="#03--bài-tập"><img src="./assets/btn_03.svg" width="23.5%" /></a>
-    <a href="#04--liên-hệ"><img src="./assets/btn_04.svg" width="23.5%" /></a>
-  </p>
+  <!-- Các "phím chọn" có ý nghĩa điều hướng tới từng mảng năng lực -->
+  <table>
+    <tr>
+      <td align="center"><a href="#01--hardware--bare-metal-c"><strong>[ 01 · Bare-metal C ]</strong><br/><sub>Thanh ghi &amp; Bitmask</sub></a></td>
+      <td align="center"><a href="#02--digital-logic--verilog"><strong>[ 02 · Logic &amp; Verilog ]</strong><br/><sub>RTL · Testbench · Sóng</sub></a></td>
+      <td align="center"><a href="#03--linux--eda-workflow"><strong>[ 03 · Linux &amp; EDA ]</strong><br/><sub>WSL2 · Makefile · Git</sub></a></td>
+      <td align="center"><a href="#04--academic--career-roadmap"><strong>[ 04 · Lộ trình IC ]</strong><br/><sub>Mục tiêu &amp; Năng lực</sub></a></td>
+    </tr>
+  </table>
+
+  <br/>
+  <a href="https://huyhocvimach.github.io">
+    <img src="https://img.shields.io/badge/M%E1%BB%9F%20Trang%20Web%20Ch%C3%ADnh-huyhocvimach.github.io-0EA5E9?style=for-the-badge" alt="Portfolio Website" />
+  </a>
 
 </div>
 
-<br/>
+---
 
-### 01 / Giới thiệu
-
-Mình là **Võ Nhật Huy** (`@huyhocvimach`), sinh viên ngành **Công nghệ Kỹ thuật Thiết kế Vi mạch** tại Đại học Công nghệ Kỹ thuật TP.HCM (**HCMUTE**).
-
-* **Định hướng:** Front-end IC Design (RTL Design & Digital Logic)
-* **Môi trường:** Ubuntu Linux (WSL2) • VS Code • Icarus Verilog • GTKWave
-* **Website Portfolio:** [huyhocvimach.github.io](https://huyhocvimach.github.io)
+### 01 · Hardware & Bare-metal C
+* **Ý nghĩa:** Làm chủ phần cứng cấp thanh ghi thay vì chỉ gọi hàm thư viện có sẵn.
+* **Thực hành:** Làm việc trực tiếp với thanh ghi (`DDRB`, `PORTB`), thao tác bitmask (`<<`, `|`, `^`) trên vi điều khiển và quy trình biên dịch/nạp qua dòng lệnh.
 
 ---
 
-### 02 / Đang học
-
-* **Kỹ thuật số & Verilog HDL:** Đại số Boole, cổng logic cơ bản, mạch tổ hợp (MUX, Decoder) và mô tả phần cứng bằng Verilog.
-* **Mô phỏng & Kiểm chứng:** Viết Testbench kiểm tra mạch, xem dạng sóng trên GTKWave và luyện bài tập trên HDLBits.
-* **Linux & Lập trình C:** Thao tác dòng lệnh trên Ubuntu, quản lý mã nguồn Git/GitHub và lập trình C mức thanh ghi.
+### 02 · Digital Logic & Verilog
+* **Ý nghĩa:** Xây dựng nền tảng mạch số làm gốc cho thiết kế RTL và kiểm chứng (Verification).
+* **Thực hành:** Biến đổi biểu thức Boole, phân tích cổng logic nhiều ngõ vào (như EXOR), viết Testbench và quan sát dạng sóng mô phỏng.
 
 ---
 
-### 03 / Bài tập
-
-* **[Bài 0 — Basic Logic Gates](https://github.com/huyhocvimach/verilog-rtl-learning-/tree/main/bai0_basic_gates):** Thiết kế các cổng logic cơ bản, viết Testbench và kiểm tra dạng sóng.
-* **[Kho lưu trữ Verilog RTL](https://github.com/huyhocvimach/verilog-rtl-learning-):** Tổng hợp các bài thực hành mạch số và Verilog theo tiến độ học tập.
+### 03 · Linux & EDA Workflow
+* **Ý nghĩa:** Rèn tác phong làm việc trên môi trường dòng lệnh chuẩn kỹ sư phần cứng/vi mạch.
+* **Thực hành:** Vận hành Ubuntu trên WSL2, tự động hóa tác vụ bằng `Makefile` và quản lý lịch sử thay đổi mã nguồn trên GitHub.
 
 ---
 
-### 04 / Liên hệ
-
-* **Website:** [https://huyhocvimach.github.io](https://huyhocvimach.github.io)
-* **GitHub:** [@huyhocvimach](https://github.com/huyhocvimach)
+### 04 · Academic & Career Roadmap
+* **Ý nghĩa:** Giữ vững nhịp học tập đều đặn và hướng rõ mục tiêu thực tập / fresher mảng IC Design.
+* **Thực hành:** Tích lũy kiến thức nền tảng từng bước, gắn kết lý thuyết trên lớp với bài thực hành/mô phỏng và cập nhật liên tục lên hồ sơ.
