@@ -34,7 +34,7 @@
 <br/><br/>
 
 > **Võ Nhật Huy (`huyhocvimach`)** · Sinh viên ngành **Công nghệ Kỹ thuật Thiết kế Vi mạch** tại **HCMUTE**  
-> Tư duy đi từ bản chất vật lý & phần cứng cấp thanh ghi đến mô tả mạch số **RTL / Verilog** trên nền tảng **Linux (WSL2)**[cite: 12, 13, 14].
+> Tư duy đi từ bản chất vật lý & phần cứng cấp thanh ghi đến mô tả mạch số **RTL / Verilog** trên nền tảng **Linux (WSL2)**.
 
 </div>
 
@@ -44,8 +44,8 @@
 Thay vì gọi các hàm thư viện che giấu phần cứng (`digitalWrite()`), mình tập trung bóc tách "hộp đen" của vi điều khiển **ATmega328P**, làm việc trực tiếp với các thanh ghi ánh xạ bộ nhớ (Memory-Mapped I/O) và cấu trúc Port 8-bit (`Port B`, `Port C`, `Port D`).
 
 * **Cấu hình hướng dữ liệu (`DDRx`):** Sử dụng mặt nạ bit (`1 << DDB5`) kết hợp phép toán logic `OR` (`|=`) để thiết lập chân `PB5` (Digital Pin 13) làm ngõ ra mà giữ nguyên toàn bộ trạng thái các chân còn lại trên Port B.
-* **Điều khiển trạng thái & Đảo bit (`PORTx`):** Ứng dụng phép toán `XOR` (`^=`) để lật trạng thái logic (`0V` $\leftrightarrow$ `5V`) chính xác tại vị trí bit mục tiêu[cite: 14].
-* **Mô hình kiểm thử Mini-ATE:** Dùng vi điều khiển làm bộ phát xung nhịp, bơm tín hiệu kiểm thử vào các mạch bán dẫn rời (Transistor BJT, IC logic 74HC) trên Breadboard để kiểm chứng bảng chân trị thực tế[cite: 13, 14].
+* **Điều khiển trạng thái & Đảo bit (`PORTx`):** Ứng dụng phép toán `XOR` (`^=`) để lật trạng thái logic (`0V` $\leftrightarrow$ `5V`) chính xác tại vị trí bit mục tiêu.
+* **Mô hình kiểm thử Mini-ATE:** Dùng vi điều khiển làm bộ phát xung nhịp, bơm tín hiệu kiểm thử vào các mạch bán dẫn rời (Transistor BJT, IC logic 74HC) trên Breadboard để kiểm chứng bảng chân trị thực tế.
 
 ```text
 [ PB7  PB6  PB5  PB4  PB3  PB2  PB1  PB0 ]   <-- Port B (8-bit Hardware Register)
